@@ -1,0 +1,40 @@
+/* Контейнер */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Hero-block */
+.hero {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  text-align: center;
+  padding: 4rem 1rem;
+}
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.btn {
+  display: inline-block;
+  background: #004080;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+.btn:hover {
+  background: #002f5e;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+  .hero {
+    padding: 2.5rem 1rem;
+  }
+}

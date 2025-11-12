@@ -1,0 +1,38 @@
+/* Контейнер */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Услуги */
+.services {
+  padding: 3rem 1rem;
+  background: #fff;
+}
+.services h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+.serviceList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.serviceList li {
+  background: #f2f6fa;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .serviceList li:hover {
+    transform: scale(1.05);
+    background-color: #004080;
+    color: #f2f6fa;
+  }
+}

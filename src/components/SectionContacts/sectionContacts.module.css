@@ -1,0 +1,21 @@
+
+/* Контейнер */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+/* Контакты */
+.contact {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+.contact a {
+  color: #004080;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}

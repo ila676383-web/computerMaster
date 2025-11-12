@@ -1,0 +1,33 @@
+/* Шапка */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.header {
+  background: #004080;
+  color: #fff;
+  padding: 1rem 0;
+}
+.headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.phone {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.title { 
+  cursor: pointer;
+}
+/* Адаптив */
+@media (max-width: 600px) {
+  .headerInner {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

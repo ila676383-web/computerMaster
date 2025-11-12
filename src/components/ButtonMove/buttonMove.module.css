@@ -1,0 +1,29 @@
+.btnMove {
+  position: fixed;
+  background: transparent;
+  bottom: 30px;
+  right: 50px;
+  display: flex;
+  gap: 40px;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.btnMove button {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.image {
+  width: 52px;
+  height: 52px;
+  filter: invert(35%) sepia(95%) saturate(4000%) hue-rotate(190deg)
+    brightness(95%) contrast(90%);
+}

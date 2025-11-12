@@ -1,0 +1,17 @@
+/* Контейнер */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* О мастере */
+.about {
+  padding: 3rem 1rem;
+  background: #e3f2fd;
+  text-align: center;
+}
+.about p {
+  max-width: 700px;
+  margin: 1rem auto 0;
+}
